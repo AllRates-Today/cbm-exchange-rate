@@ -32,48 +32,48 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Central Bank of Myanmar — 38 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-02 by Central Bank of Myanmar — 38 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MMK | reference | 1396.5 |
-| BDT | MMK | reference | 16.71 |
-| BND | MMK | reference | 1627.47 |
-| BRL | MMK | reference | 377.1 |
-| CAD | MMK | reference | 1472.86 |
-| CHF | MMK | reference | 2502.23 |
-| CNY | MMK | reference | 315.54 |
-| CZK | MMK | reference | 94.18 |
-| DKK | MMK | reference | 306.67 |
-| EGP | MMK | reference | 38.66 |
-| EUR | MMK | reference | 2291.94 |
-| GBP | MMK | reference | 2745.33 |
-| HKD | MMK | reference | 267.92 |
-| IDR | MMK | reference | 0.1143 |
-| ILS | MMK | reference | 645.62 |
-| INR | MMK | reference | 22.73 |
-| JPY | MMK | reference | 13.1414 |
-| KES | MMK | reference | 16.12 |
-| KHR | MMK | reference | 0.5147 |
-| KRW | MMK | reference | 1.5832 |
-| KWD | MMK | reference | 6792.82 |
-| LAK | MMK | reference | 0.093 |
+| AUD | MMK | reference | 1392.51 |
+| BDT | MMK | reference | 16.69 |
+| BND | MMK | reference | 1622.5 |
+| BRL | MMK | reference | 375.51 |
+| CAD | MMK | reference | 1472.24 |
+| CHF | MMK | reference | 2476.27 |
+| CNY | MMK | reference | 315.32 |
+| CZK | MMK | reference | 93.69 |
+| DKK | MMK | reference | 305.12 |
+| EGP | MMK | reference | 38.77 |
+| EUR | MMK | reference | 2280.29 |
+| GBP | MMK | reference | 2733.68 |
+| HKD | MMK | reference | 267.96 |
+| IDR | MMK | reference | 0.1142 |
+| ILS | MMK | reference | 644.21 |
+| INR | MMK | reference | 22.58 |
+| JPY | MMK | reference | 13.0334 |
+| KES | MMK | reference | 16.13 |
+| KHR | MMK | reference | 0.5125 |
+| KRW | MMK | reference | 1.581 |
+| KWD | MMK | reference | 6788.43 |
+| LAK | MMK | reference | 0.0929 |
 | LKR | MMK | reference | 6.31 |
-| MYR | MMK | reference | 508.35 |
-| NOK | MMK | reference | 214.53 |
-| NPR | MMK | reference | 14.21 |
-| NZD | MMK | reference | 1142.09 |
-| PHP | MMK | reference | 32.95 |
+| MYR | MMK | reference | 504.44 |
+| NOK | MMK | reference | 214.05 |
+| NPR | MMK | reference | 14.11 |
+| NZD | MMK | reference | 1139.88 |
+| PHP | MMK | reference | 32.83 |
 | PKR | MMK | reference | 7.6 |
-| RSD | MMK | reference | 19.48 |
-| RUB | MMK | reference | 25.42 |
-| SAR | MMK | reference | 559.58 |
-| SEK | MMK | reference | 205.02 |
-| SGD | MMK | reference | 1627.47 |
-| THB | MMK | reference | 62.03 |
+| RSD | MMK | reference | 19.38 |
+| RUB | MMK | reference | 25.36 |
+| SAR | MMK | reference | 559.54 |
+| SEK | MMK | reference | 203.98 |
+| SGD | MMK | reference | 1622.5 |
+| THB | MMK | reference | 61.66 |
 | USD | MMK | reference | 2100 |
-| VND | MMK | reference | 0.0809 |
-| ZAR | MMK | reference | 121.29 |
+| VND | MMK | reference | 0.0802 |
+| ZAR | MMK | reference | 120.56 |
 
 </details>
 
